@@ -1,0 +1,430 @@
+{
+  "version": "1.0.0",
+  "description": "Maintainable technical skill taxonomy for JobLens India Tech Job Market analysis.",
+  "skills": [
+    {
+      "canonical": "Python",
+      "category": "Programming Languages",
+      "aliases": ["python", "python3", "python 3", "py"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Java",
+      "category": "Programming Languages",
+      "aliases": ["java", "core java", "java 8", "java 11", "java 17", "j2ee", "jee"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "JavaScript",
+      "category": "Programming Languages",
+      "aliases": ["javascript", "js", "es6", "ecmascript", "vanilla js"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "TypeScript",
+      "category": "Programming Languages",
+      "aliases": ["typescript", "ts"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "C++",
+      "category": "Programming Languages",
+      "aliases": ["c++", "cpp"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "C#",
+      "category": "Programming Languages",
+      "aliases": ["c#", "csharp", "c-sharp"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "C",
+      "category": "Programming Languages",
+      "aliases": ["c programming", "c language"],
+      "case_sensitive_aliases": ["C"],
+      "tag_only_aliases": ["c"]
+    },
+    {
+      "canonical": "Go",
+      "category": "Programming Languages",
+      "aliases": ["golang", "go lang"],
+      "case_sensitive_aliases": ["Go"],
+      "tag_only_aliases": ["go"]
+    },
+    {
+      "canonical": "R",
+      "category": "Programming Languages",
+      "aliases": ["r programming", "r language", "rstudio"],
+      "case_sensitive_aliases": ["R"],
+      "tag_only_aliases": ["r"]
+    },
+    {
+      "canonical": "Scala",
+      "category": "Programming Languages",
+      "aliases": ["scala"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Ruby",
+      "category": "Programming Languages",
+      "aliases": ["ruby", "ruby on rails", "ror"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "PHP",
+      "category": "Programming Languages",
+      "aliases": ["php", "laravel"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Kotlin",
+      "category": "Programming Languages",
+      "aliases": ["kotlin"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Swift",
+      "category": "Programming Languages",
+      "aliases": ["swift"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Rust",
+      "category": "Programming Languages",
+      "aliases": ["rust", "rustlang"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "HTML",
+      "category": "Frontend Development",
+      "aliases": ["html", "html5"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "CSS",
+      "category": "Frontend Development",
+      "aliases": ["css", "css3", "scss", "sass", "tailwind css", "tailwindcss"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "React",
+      "category": "Frontend Development",
+      "aliases": ["react", "reactjs", "react.js", "react native"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Angular",
+      "category": "Frontend Development",
+      "aliases": ["angular", "angularjs", "angular.js"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Vue.js",
+      "category": "Frontend Development",
+      "aliases": ["vue", "vuejs", "vue.js"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Next.js",
+      "category": "Frontend Development",
+      "aliases": ["next.js", "nextjs"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Node.js",
+      "category": "Backend Development",
+      "aliases": ["node.js", "nodejs", "node js", "express.js", "expressjs"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Spring Boot",
+      "category": "Backend Development",
+      "aliases": ["spring boot", "springboot", "spring framework", "spring mvc"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Django",
+      "category": "Backend Development",
+      "aliases": ["django"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Flask",
+      "category": "Backend Development",
+      "aliases": ["flask"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "FastAPI",
+      "category": "Backend Development",
+      "aliases": ["fastapi", "fast api"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": ".NET",
+      "category": "Backend Development",
+      "aliases": [".net", "dotnet", "asp.net", ".net core"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "REST APIs",
+      "category": "Web Development",
+      "aliases": ["rest api", "rest apis", "restful", "restful api", "restful apis"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "GraphQL",
+      "category": "Web Development",
+      "aliases": ["graphql"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Microservices",
+      "category": "Backend Development",
+      "aliases": ["microservices", "microservice"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "SQL",
+      "category": "Databases",
+      "aliases": ["sql", "t-sql", "pl/sql", "plsql"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "PostgreSQL",
+      "category": "Databases",
+      "aliases": ["postgresql", "postgres"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "MySQL",
+      "category": "Databases",
+      "aliases": ["mysql"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "MongoDB",
+      "category": "Databases",
+      "aliases": ["mongodb", "mongo"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Oracle",
+      "category": "Databases",
+      "aliases": ["oracle", "oracle db", "oracle sql"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Redis",
+      "category": "Databases",
+      "aliases": ["redis"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Elasticsearch",
+      "category": "Databases",
+      "aliases": ["elasticsearch", "elastic search"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Snowflake",
+      "category": "Databases",
+      "aliases": ["snowflake"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "AWS",
+      "category": "Cloud Computing",
+      "aliases": ["aws", "amazon web services", "aws lambda", "aws ec2", "aws s3"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Azure",
+      "category": "Cloud Computing",
+      "aliases": ["azure", "microsoft azure", "azure devops", "azure data factory"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "GCP",
+      "category": "Cloud Computing",
+      "aliases": ["gcp", "google cloud", "google cloud platform"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Docker",
+      "category": "DevOps",
+      "aliases": ["docker", "dockerfile"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Kubernetes",
+      "category": "DevOps",
+      "aliases": ["kubernetes", "k8s"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "CI/CD",
+      "category": "DevOps",
+      "aliases": ["ci/cd", "cicd", "ci cd"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Jenkins",
+      "category": "DevOps",
+      "aliases": ["jenkins"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Terraform",
+      "category": "DevOps",
+      "aliases": ["terraform"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Ansible",
+      "category": "DevOps",
+      "aliases": ["ansible"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Linux",
+      "category": "DevOps",
+      "aliases": ["linux", "unix", "bash", "shell scripting"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Machine Learning",
+      "category": "Machine Learning",
+      "aliases": ["machine learning", "ml"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Deep Learning",
+      "category": "Machine Learning",
+      "aliases": ["deep learning", "neural networks", "cnn", "rnn", "lstm"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "NLP",
+      "category": "AI",
+      "aliases": ["nlp", "natural language processing"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Computer Vision",
+      "category": "AI",
+      "aliases": ["computer vision", "opencv"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "AI",
+      "category": "AI",
+      "aliases": ["artificial intelligence", "generative ai", "genai"],
+      "case_sensitive_aliases": ["AI"],
+      "tag_only_aliases": ["ai"]
+    },
+    {
+      "canonical": "LLMs",
+      "category": "AI",
+      "aliases": ["llm", "llms", "large language model", "large language models", "langchain", "rag"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "TensorFlow",
+      "category": "Machine Learning",
+      "aliases": ["tensorflow", "tensor flow"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "PyTorch",
+      "category": "Machine Learning",
+      "aliases": ["pytorch"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Scikit-learn",
+      "category": "Machine Learning",
+      "aliases": ["scikit-learn", "sklearn", "scikit learn"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Pandas",
+      "category": "Data Science",
+      "aliases": ["pandas"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "NumPy",
+      "category": "Data Science",
+      "aliases": ["numpy"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Apache Spark",
+      "category": "Data Science",
+      "aliases": ["spark", "apache spark", "pyspark"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Hadoop",
+      "category": "Data Science",
+      "aliases": ["hadoop", "hive"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Apache Kafka",
+      "category": "Backend Development",
+      "aliases": ["kafka", "apache kafka"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Power BI",
+      "category": "Data Analytics",
+      "aliases": ["power bi", "powerbi"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Tableau",
+      "category": "Data Analytics",
+      "aliases": ["tableau"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Excel",
+      "category": "Data Analytics",
+      "aliases": ["excel", "ms excel", "microsoft excel", "advanced excel"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "ETL",
+      "category": "Data Analytics",
+      "aliases": ["etl", "data pipeline", "data pipelines", "informatica"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Git",
+      "category": "Tools and Frameworks",
+      "aliases": ["git", "github", "gitlab", "bitbucket"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Jira",
+      "category": "Tools and Frameworks",
+      "aliases": ["jira"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Selenium",
+      "category": "Tools and Frameworks",
+      "aliases": ["selenium"],
+      "case_sensitive_aliases": []
+    },
+    {
+      "canonical": "Agile",
+      "category": "Tools and Frameworks",
+      "aliases": ["agile", "scrum"],
+      "case_sensitive_aliases": []
+    }
+  ]
+}

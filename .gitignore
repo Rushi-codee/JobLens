@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Raw & Processed Datasets (large files; regenerated via pipeline)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+*.part
+*.tmp
+
+# SQLite Database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.db-journal
+
+# Streamlit secrets & logs
+.streamlit/secrets.toml
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
