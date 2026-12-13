@@ -33,22 +33,33 @@ from src.database import DEFAULT_DB_PATH
 PRIMARY_BLUE = "#2563EB"
 BLUE_PALETTE = ["#2563EB", "#3B82F6", "#60A5FA", "#1D4ED8", "#93C5FD", "#1E40AF"]
 MUTED_SLATE = "#64748B"
+LOGO_PATH = Path(__file__).resolve().parent.parent / "assets" / "joblens-logo.png"
 
 CUSTOM_CSS = """
 <style>
     .stApp {
         background-color: #F8FAFC;
     }
-    .block-container {
-        padding-top: 1.5rem;
+    .block-container,
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 5.25rem !important;
         padding-bottom: 2.5rem;
         max-width: 1240px;
+    }
+    @media (max-width: 768px) {
+        .block-container,
+        [data-testid="stMainBlockContainer"] {
+            padding-top: 5rem !important;
+            padding-left: 1rem !important;
+            padding-right: 1rem !important;
+        }
     }
     section[data-testid="stSidebar"] {
         background-color: #FFFFFF;
         border-right: 1px solid #E2E8F0;
     }
     .jl-page-header {
+        margin-top: 0.25rem;
         margin-bottom: 1.25rem;
     }
     .jl-page-title {
@@ -57,6 +68,7 @@ CUSTOM_CSS = """
         color: #0F172A;
         margin: 0 0 0.25rem 0;
         line-height: 1.25;
+        overflow-wrap: break-word;
     }
     .jl-page-subtitle {
         font-size: 0.98rem;
@@ -160,9 +172,10 @@ def ensure_database_ready() -> None:
 
 def setup_page(page_title: str, header_title: str, subtitle: str) -> None:
     """Configure Streamlit page, inject light-theme CSS, and render sidebar + header."""
+    page_icon: str = str(LOGO_PATH) if LOGO_PATH.exists() else ":material/query_stats:"
     st.set_page_config(
         page_title=f"{page_title} | JobLens",
-        page_icon="🔎",
+        page_icon=page_icon,
         layout="wide",
         initial_sidebar_state="expanded",
     )
@@ -183,10 +196,10 @@ def setup_page(page_title: str, header_title: str, subtitle: str) -> None:
 def render_sidebar_branding() -> None:
     """Display JobLens branding and dataset provenance in the left sidebar."""
     with st.sidebar:
-        logo_path = Path(__file__).resolve().parent.parent / "assets" / "logo.png"
-        if logo_path.exists():
-            st.image(str(logo_path), width=48)
-        st.markdown("### 🔎 JobLens")
+        if LOGO_PATH.exists():
+            st.image(str(LOGO_PATH), width=185)
+        else:
+            st.markdown("### JobLens")
         st.caption("Placement Intelligence Platform")
         st.divider()
         st.markdown("**Data Provenance**")

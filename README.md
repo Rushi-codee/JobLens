@@ -97,6 +97,7 @@ JobLens/
 │   └── dashboard_implementation_report.md
 │
 └── assets/
+    └── joblens-logo.png                # Official JobLens sidebar & favicon logo
 ```
 
 ---
@@ -151,7 +152,7 @@ See [DATA_SOURCES.md](DATA_SOURCES.md) for complete provenance, checksums, and l
 ### 1. Clone the Repository & Create a Virtual Environment
 
 ```powershell
-git clone <your-repo-url> JobLens
+git clone https://github.com/Rushi-codee/JobLens.git
 cd JobLens
 python -m venv .venv
 .venv\Scripts\Activate.ps1

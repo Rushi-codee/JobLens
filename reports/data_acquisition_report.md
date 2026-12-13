@@ -1,6 +1,6 @@
 # Data Acquisition Report — JobLens (Phase 2)
 
-**Generated:** 2026-12-09 07:59:03 UTC
+**Generated:** 2026-12-13 05:25:35 UTC
 
 > **Analytical Separation Rule:** Jobspiq aggregate statistics (`CC BY 4.0`, Dec 2026) and Naukri individual job postings (`CC BY-NC 4.0`, historical snapshot) are stored and analyzed separately. Their counts are never combined, and historical Naukri postings are never presented as current live vacancies.
 
@@ -20,7 +20,7 @@
 - **Source URL:** https://raw.githubusercontent.com/jobspiq/jobspiq-public/main/data/2026-12-01/skills-demand-india.csv
 - **Licence:** CC BY 4.0
 - **Required Attribution:** `Jobspiq (https://jobspiq.in/data), CC BY 4.0`
-- **Download Date:** 2026-12-09 07:57:19 UTC
+- **Download Date:** 2026-12-13 05:22:50 UTC
 - **Snapshot / Collection Date:** 2026-12-01
 - **File Size:** 8.81 KB (9,017 bytes)
 - **SHA-256:** `e22c1d2c88c22329cce8563b8b231af9ddd51276b4117521a26516cf4675232b`
@@ -31,7 +31,7 @@
 - **Source URL:** https://raw.githubusercontent.com/jobspiq/jobspiq-public/main/data/2026-12-01/tech-salaries-stated-india.csv
 - **Licence:** CC BY 4.0
 - **Required Attribution:** `Jobspiq (https://jobspiq.in/data), CC BY 4.0`
-- **Download Date:** 2026-12-09 07:57:20 UTC
+- **Download Date:** 2026-12-13 05:22:51 UTC
 - **Snapshot / Collection Date:** 2026-12-01
 - **File Size:** 2.72 KB (2,781 bytes)
 - **SHA-256:** `8634704e336fe87880cd337ce82401950f2dd115fc5cd66961f24f19d7353bb3`
@@ -42,7 +42,7 @@
 - **Source URL:** https://huggingface.co/datasets/muhammetakkurt/naukri-jobs-dataset/resolve/main/naukri_software_engineer.jsonl
 - **Licence:** CC BY-NC 4.0 (Non-Commercial Academic Use Only)
 - **Required Attribution:** `muhammetakkurt/naukri-jobs-dataset (Hugging Face), CC BY-NC 4.0`
-- **Download Date:** 2026-12-09 07:58:38 UTC
+- **Download Date:** 2026-12-13 05:24:57 UTC
 - **Snapshot / Collection Date:** 1970-01-01 to 2024-12-23
 - **File Size:** 156.47 MB (164,070,951 bytes)
 - **SHA-256:** `2be601ede449d0dc55b7fe947ecd3b1b318d877cb6e815e3f9ce13e055e089cb`
@@ -53,7 +53,7 @@
 - **Source URL:** https://huggingface.co/datasets/muhammetakkurt/naukri-jobs-dataset/resolve/main/naukri_data_scientist.jsonl
 - **Licence:** CC BY-NC 4.0 (Non-Commercial Academic Use Only)
 - **Required Attribution:** `muhammetakkurt/naukri-jobs-dataset (Hugging Face), CC BY-NC 4.0`
-- **Download Date:** 2026-12-09 07:59:02 UTC
+- **Download Date:** 2026-12-13 05:25:34 UTC
 - **Snapshot / Collection Date:** 1970-01-01 to 2024-12-23
 - **File Size:** 26.51 MB (27,796,734 bytes)
 - **SHA-256:** `8deae3acc32107aea89e1cbb3ce5e4107647d872d9166e1a4b983da93e85d3b7`

@@ -9,10 +9,14 @@ dist/
 .coverage
 htmlcov/
 
-# Virtual Environments
+# Virtual Environments & Credentials
 .venv/
 venv/
 env/
+ENV/
+.env
+.env.*
+.envrc
 
 # Raw & Processed Datasets (large files; regenerated via pipeline)
 data/raw/*
@@ -34,8 +38,11 @@ database/*.db-journal
 .streamlit/secrets.toml
 *.log
 
-# IDE / OS
+# IDE / OS / Temporary
 .vscode/
 .idea/
+.mypy_cache/
+.ruff_cache/
+tempCodeRunnerFile.py
 .DS_Store
 Thumbs.db

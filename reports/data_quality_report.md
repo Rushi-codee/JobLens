@@ -1,6 +1,6 @@
 # Data Quality & Schema Validation Report — JobLens (Phase 2)
 
-**Generated:** 2026-12-09 07:59:03 UTC
+**Generated:** 2026-12-13 05:25:35 UTC
 
 ## 1. Jobspiq CSV Validation
 
